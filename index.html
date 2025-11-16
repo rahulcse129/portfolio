@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rahul Pal — Academic Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0f1724; --card:#0b1320; --muted:#98a0b3; --accent:#6ee7b7; --glass: rgba(255,255,255,0.03); font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+  *{box-sizing:border-box} body{margin:0; background:linear-gradient(180deg,#07111b 0%, #0b1830 100%); color:#e6eef8; padding:28px;}
+  .wrapper{max-width:1000px;margin:0 auto}
+  header.cover{display:flex;gap:20px;align-items:center;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:28px;border-radius:12px}
+  .photo{width:160px;height:160px;border-radius:12px;background:#123;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--accent)}
+  h1{margin:0;font-size:28px}
+  .meta{color:var(--muted);margin-top:6px}
+  nav.toc{margin:18px 0;padding:18px;background:var(--card);border-radius:12px}
+  nav.toc a{display:block;color:var(--accent);text-decoration:none;margin:6px 0}
+  section.card{background:var(--card);padding:20px;border-radius:10px;margin-bottom:14px}
+  .two-col{display:grid;grid-template-columns:1fr 340px;gap:18px}
+  @media(max-width:880px){.two-col{grid-template-columns:1fr} .photo{width:110px;height:110px}}
+  .small{color:var(--muted);font-size:14px}
+  .skill-pill{display:inline-block;padding:6px 10px;margin:6px;border-radius:999px;background:rgba(255,255,255,0.02)}
+  .project-visual{height:160px;background:#071827;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+  .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,#0ea5a9,#6ee7b7);color:#042027;text-decoration:none;font-weight:700}
+  details summary{cursor:pointer}
+  footer{color:var(--muted);text-align:center;margin-top:20px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(max-width:600px){.swot{grid-template-columns:1fr}}
+  .photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #0a1b28;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       
+  object-position: center;  
+  display: block;
+}
+.project-visual {
+  width: 100%;
+  height: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #071827;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+</style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Cover Page -->
+    <header class="cover" id="cover">
+      <div class="photo">
+        <img src="images/profile.jpg" alt="Rahul Pal">
+      </div>
+      <div>
+        <h1>Rahul Pal</h1>
+        <div class="meta">B.Tech, Computer Science & Engineering — Pandit Deendayal Energy University</div>
+        <p style="margin-top:10px;font-weight:600;color:var(--accent)">Tagline: Building bridges between data, code and human-centered design — learning by doing, reflecting, and improving.</p>
+      </div>
+    </header>
+
+    <!-- Table of Contents -->
+    <nav class="toc card" id="toc">
+      <strong>Table of Contents</strong>
+      <a href="#introduction">1. Introduction & Learning Philosophy</a>
+      <a href="#resume">2. Resume / CV</a>
+      <a href="#projects">3. Interdisciplinary Projects & Research</a>
+      <a href="#skills">4. Advanced Skill Development & Mastery</a>
+      <a href="#leadership">5. Collaborative & Leadership Experiences</a>
+      <a href="#ethics">6. Global Awareness & Ethical Considerations</a>
+      <a href="#future">7. Future Aspirations & Professional Development</a>
+      <a href="#conclusion">8. Conclusion & Self-Assessment</a>
+      <a href="#testimonial">9. Testimonial</a>
+    </nav>
+
+    <!-- Introduction -->
+    <section class="card" id="introduction">
+      <h2>Introduction & Learning Philosophy</h2>
+      <p class="small">My learning journey started with curiosity about how software can model and solve real-world problems. I believe in an iterative practice: prototype quickly, evaluate with data, learn from failures, and refine. Core values: intellectual honesty, collaborative growth, and impact-driven engineering. I approach problems through experimentation, grounded theory, and a bias toward building minimal viable solutions that can be evaluated and scaled.</p>
+      <details>
+        <summary><strong>Long-form reflection (expand)</strong></summary>
+        <p class="small">Over the past years I moved from learning syntax to thinking in systems — combining algorithms, user experience and domain knowledge. I emphasize cross-disciplinary learning: mixing domain expertise (e.g., environmental science for DisasterScope) with software engineering and data visualization to create tools that inform decision-makers. I value mentorship, reproducible work, and open communication.</p>
+      </details>
+    </section>
+
+    <!-- Resume/CV -->
+    <section class="card" id="resume">
+      <h2>Resume / CV</h2>
+      <div class="two-col">
+        <div>
+          <h3>Education</h3>
+          <p class="small"><strong>B.Tech, Computer Science & Engineering</strong><br>Pandit Deendayal Energy University (PDEU) — 2023–2027</p>
+
+          <h3>Work Experience</h3>
+          <p class="small"><strong>Intern / Project Contributor</strong><br>Various short-term projects and hackathons including NASA Space Apps (Regional Top 10), Amazon ML Summer School selection activities, and company case simulations (Deloitte & Accenture).</p>
+
+          <h3>Areas of Interest & Specialization</h3>
+          <p class="small">Full-Stack Development, Applied Machine Learning, Data Visualisation, Geospatial Analysis, Human-Centered Design.</p>
+
+          <h3>Skills</h3>
+          <div>
+            <div class="small"><strong>Technical:</strong></div>
+            <div>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">MongoDB / SQL</span>
+              <span class="skill-pill">NumPy / Pandas</span>
+              <span class="skill-pill">scikit-learn</span>
+            </div>
+
+            <div style="margin-top:8px" class="small"><strong>Soft Skills:</strong></div>
+            <div>
+              <span class="skill-pill">Leadership</span>
+              <span class="skill-pill">Communication</span>
+              <span class="skill-pill">Collaboration</span>
+              <span class="skill-pill">Problem Solving</span>
+            </div>
+          </div>
+
+          <h3 style="margin-top:12px">Certifications & Professional Development</h3>
+          <p class="small">Amazon ML related coursework selection, multiple hackathon participation certificates, and completed corporate simulation modules.</p>
+
+          <h3>Awards & Honors</h3>
+          <p class="small">NASA Space Apps — Regional Top 10; selections for summer programs and merit recognitions at university events.</p>
+
+          <h3 style="margin-top:12px">Volunteer & Co-curricular</h3>
+          <p class="small">Volunteer at university tech events, peer mentorship in coding clubs, astronomy outreach (ISS/wildfire visualization demos).</p>
+
+          <h3>Hobbies</h3>
+          <p class="small">Astrophotography, road trips, electronic music, DIY hardware projects.</p>
+        </div>
+
+        <aside>
+          <h4>Contact</h4>
+          <p class="small">Email: rahulcse129@gmail.com<br>Phone: +91 7096310692<br>LinkedIn: linkedin.com/in/rahul-pal-b28b9727b<br>Website: rahulsportfolio.tech</p>
+
+          <h4>Quick CV Download</h4>
+          <p class="small"><a class="btn" href="#resume-file" onclick="alert('Place your resume file link here or upload to your hosting and replace this link.')">Download Resume (placeholder)</a></p>
+
+          <h4>Job Profile Desired</h4>
+          <p class="small">Full-Stack Developer / Data Engineer / Applied ML Intern</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interdisciplinary Projects -->
+    <section class="card" id="projects">
+      <h2>Interdisciplinary Projects & Research</h2>
+
+      <!-- Project 1 -->
+      <article style="margin-bottom:12px">
+        <h3>DisasterScope — Real-time Disaster Monitoring</h3>
+        <p class="small"><strong>Overview:</strong> A full-stack web platform integrating satellite wildfire data with ISS tracking to visualize risk and provide situational awareness.</p>
+        <p class="small"><strong>Objectives:</strong> Combine remote sensing feeds with geospatial visualization to enable rapid understanding of wildfire spread.</p>
+        <p class="small"><strong>Methodologies:</strong> API aggregation (NASA FIRMS), geospatial mapping (Leaflet/Mapbox), backend proxy (Node.js) for secure key management, frontend visualizations with React and D3 for time-series.</p>
+        <div class="project-visual">
+          <img src="images/disasterscope.jpg" alt="DisasterScope project screenshot">
+        </div>
+        <p class="small"><strong>Outcomes & Innovations:</strong> Prototype capable of overlaying fire hotspots with satellite tracks; optimized tile loading and implemented alert filters to reduce noise.</p>
+        <p class="small"><strong>Challenges & Solutions:</strong> Dealt with rate-limited APIs by caching and batching requests; improved UX for mobile by simplifying layers and using progressive disclosure.</p>
+      </article>
+
+      <!-- Project 2 -->
+      <article style="margin-bottom:12px">
+        <h3>RealStreak — Habit & Focus Mobile App</h3>
+        <p class="small"><strong>Overview:</strong> A mobile app that locks or limits phone features to encourage face-to-face interactions, using streak-based gamification and timers.</p>
+        <p class="small"><strong>Methodologies:</strong> React Native + Expo, local secure storage for session data, accessibility-first UI, behavioral design patterns for habit formation.</p>
+        <div class="project-visual">
+          <img src="images/realstreak.jpg" alt="RealStreak mobile app logo">
+        </div>
+
+        <p class="small"><strong>Outcomes:</strong> Improved user engagement in pilot tests; measurable increase in uninterrupted social time for participants over 2 weeks.</p>
+        <p class="small"><strong>Challenges & Solutions:</strong> Ethical concerns around device locking were addressed by making controls user-consent driven and reversible; implemented fallback and emergency override paths.</p>
+      </article>
+
+      <!-- Project 3 -->
+      <article>
+        <h3>NASA Space Apps — Multidisciplinary Hack</h3>
+        <p class="small"><strong>Overview & Objective:</strong> Built cross-disciplinary prototypes applying remote sensing, UI/UX design and data analysis to address regional environmental questions.</p>
+        <div class="project-visual">
+          <img src="images/NASA.jpg" alt="NASA Hackathon Certificate">
+        </div>
+        <p class="small"><strong>Critical analysis:</strong> Demonstrated how domain knowledge (environmental science) plus rapid prototyping leads to actionable prototypes; documented lessons on reproducibility and open-data licensing.</p>
+      </article>
+    </section>
+
+    <!-- Advanced Skills -->
+    <section class="card" id="skills">
+      <h2>Advanced Skill Development & Mastery</h2>
+      <p class="small">Below are curated skill artefacts and explanations showing technical depth and applied competence.</p>
+
+      <h3>1) Geospatial Data Pipelines</h3>
+      <p class="small"><strong>Artefact:</strong> (Code snippet) A sample Node.js function that fetches FIRMS data and normalizes it for the frontend.</p>
+      <pre style="background:#071827;padding:10px;border-radius:8px;color:#bcd">
+// fetch and normalize sample (pseudo)
+async function fetchFIRMS(date){
+  const res = await fetch(`/api/firms?date=${date}`);
+  const data = await res.json();
+  return data.features.map(f=>({lat:f.geometry.coordinates[1], lon:f.geometry.coordinates[0], brightness:f.properties.brightness}));
+}
+      </pre>
+
+      <h3>2) Applied ML — Classification & Feature Engineering</h3>
+      <p class="small">Artefact: Feature engineering approach for small-sample datasets, cross-validation strategy, and model selection rationale (scikit-learn). Include experiment logs and selected hyperparameters.</p>
+
+      <h3>3) Leadership in Product Design</h3>
+      <p class="small">Artefact: Design thinking workshop outputs, user journey maps, and a short A/B test summary showing improved onboarding completion.</p>
+
+      <h3>4) Communication & Teaching</h3>
+      <p class="small">Artefact: Slides and recording references for peer workshops, plus sample feedback showing improvements in participants' coding proficiency.</p>
+    </section>
+
+    <!-- Leadership -->
+    <section class="card" id="leadership">
+      <h2>Collaborative & Leadership Experiences</h2>
+      <p class="small"><strong>Role:</strong> Team Lead — DisasterScope (Hackathon build)</p>
+      <p class="small"><strong>Responsibilities:</strong> Coordinated backend and frontend integration, managed sprint tasks, delegated data cleaning and visualization tasks, and handled stakeholder demo delivery.</p>
+      <p class="small"><strong>Team Dynamics & Conflict Resolution:</strong> Used weekly retros, clear issue ownership in GitHub, and mediated prioritization conflicts by focusing on user-impact MVP features.</p>
+      <p class="small"><strong>Outcome:</strong> Delivered working prototype within 48 hours and achieved regional top-10 placement.</p>
+    </section>
+
+    <!-- Ethics -->
+    <section class="card" id="ethics">
+      <h2>Global Awareness & Ethical Considerations</h2>
+      <p class="small">Worked on projects where ethical issues arose (e.g., user autonomy in device-locking apps; privacy when handling geolocation and satellite data). Below are two case analyses.</p>
+
+      <details>
+        <summary><strong>Case Study 1: User Autonomy & Consent (RealStreak)</strong></summary>
+        <p class="small">Problem: Locking devices raises autonomy concerns. Analysis: Introduced explicit informed-consent flows, an emergency bypass, and transparent data use statements. Reflection: Designers must prioritize reversibility and clear user agency.</p>
+      </details>
+
+      <details>
+        <summary><strong>Case Study 2: Environmental Data Use</strong></summary>
+        <p class="small">Problem: Public environmental data can be misinterpreted. Analysis: Added uncertainty visualizations and source attributions. Reflection: Communicating limits of data is ethically necessary to prevent harm from misinformed decisions.</p>
+      </details>
+    </section>
+
+    <!-- Future -->
+    <section class="card" id="future">
+      <h2>Future Aspirations & Professional Development</h2>
+      <p class="small">Short-term (1–2 years): Gain industry experience in full-stack or data engineering roles; contribute to open-source geospatial tools. Medium-term (3–5 years): Lead a product team building ML-driven decision-support tools for environmental or social impact domains. Strategies: continuous coursework, mentorship, publishing reproducible notebooks, and targeted internships.</p>
+    </section>
+
+    <!-- Conclusion & Self-Assessment -->
+    <section class="card" id="conclusion">
+      <h2>Conclusion & Self-Assessment</h2>
+      <p class="small">Key achievements: Built multiple cross-disciplinary prototypes; placed in regional competitions; developed pipelines for geospatial data. Lessons: Prioritize reproducibility, user-centered design, and measurable outcomes.</p>
+
+      <h3>SWOT Analysis</h3>
+      <div class="swot">
+        <div>
+          <h4>Strengths</h4>
+          <p class="small">Rapid prototyping, cross-disciplinary synthesis, strong technical foundation.</p>
+        </div>
+        <div>
+          <h4>Weaknesses</h4>
+          <p class="small">Limited long-term industry experience; need deeper statistical ML rigor for some tasks.</p>
+        </div>
+        <div>
+          <h4>Opportunities</h4>
+          <p class="small">Open-source contributions, internships, interdisciplinary research collaborations.</p>
+        </div>
+        <div>
+          <h4>Threats</h4>
+          <p class="small">Rapid changes in tooling; competition for top research/internship spots.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="card" id="testimonial">
+      <h2>Testimonial</h2>
+      <p class="small"><em>"Rahul demonstrates strong technical curiosity, fast learning, and collaborative leadership. His ability to synthesize domain knowledge and ship prototypes is impressive."</em><br><strong>- Prof. M.K Mehta</strong></p>
+    </section>
+
+    <footer>
+      <p class="small">Thank You For Showing Interest In My Portfolio, I Hope We would get in Touch Very Soon.</p>
+    </footer>
+  </div>
+
+<script>
+  // smooth scroll for internal nav
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); }
+    })
+  })
+</script>
+</body>
+</html>
